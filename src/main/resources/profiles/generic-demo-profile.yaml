@@ -1,0 +1,26 @@
+schemaVersion: 1
+name: "Generic Demo Profile"
+bindings:
+  # Button press actions
+  - gesture: "A.press"
+    action: "say_hello"
+  - gesture: "B.press"
+    action: "increment_counter"
+  - gesture: "X.press"
+    action: "toggle_lights"
+  - gesture: "Y.press"
+    action: "show_status"
+  
+  # Analog stick movement actions
+  - gesture: "LY<-0.3"
+    action: "move_forward"
+  - gesture: "LY>0.3"
+    action: "move_backward"
+  - gesture: "RX<-0.3"
+    action: "turn_left"
+  - gesture: "RX>0.3"
+    action: "turn_right"
+  
+  # Custom demo action
+  - gesture: "START.press"
+    action: "demo_action"

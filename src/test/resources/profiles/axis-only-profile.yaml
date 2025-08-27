@@ -1,0 +1,11 @@
+schemaVersion: 1
+name: "Axis Only Profile"
+bindings:
+  - gesture: "LX>0.5"
+    action: "DRIVE_SET_SWAY"
+  - gesture: "LY<-0.3"
+    action: "DRIVE_SET_HEAVE"
+  - gesture: "RX>0.2"
+    action: "DRIVE_SET_SWAY"
+  - gesture: "RY<-0.1"
+    action: "DRIVE_SET_SURGE"

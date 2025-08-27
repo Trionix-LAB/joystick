@@ -1,0 +1,30 @@
+schemaVersion: 1
+name: "Test Generic Profile"
+bindings:
+  # Button press/release gestures
+  - gesture: "A.press"
+    action: "take_screenshot"
+  - gesture: "B.press"
+    action: "toggle_lights"
+  - gesture: "RB.press"
+    action: "turn_right"
+  - gesture: "RB.release"
+    action: "stop_turning"
+  - gesture: "LB.press"
+    action: "turn_left"
+  - gesture: "LB.release"
+    action: "stop_turning"
+    
+  # Axis threshold gestures
+  - gesture: "LY<-0.1"
+    action: "move_up"
+  - gesture: "RY<-0.1"
+    action: "move_forward"
+  - gesture: "RX>0.1"
+    action: "move_right"
+    
+  # DPAD gestures
+  - gesture: "DPAD_UP.press"
+    action: "look_up"
+  - gesture: "DPAD_DOWN.press"
+    action: "look_down"

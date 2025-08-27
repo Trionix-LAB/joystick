@@ -1,0 +1,11 @@
+schemaVersion: 1
+name: "DPAD Test Profile"
+bindings:
+  - gesture: "DPAD_UP.press"
+    action: "CAMERA_TILT_UP_CONT"
+  - gesture: "DPAD_DOWN.press"
+    action: "CAMERA_TILT_DOWN_CONT"
+  - gesture: "DPAD_LEFT.press"
+    action: "GRIP_OPEN"
+  - gesture: "DPAD_RIGHT.press"
+    action: "GRIP_CLOSE"
